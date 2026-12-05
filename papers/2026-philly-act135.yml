@@ -13,8 +13,8 @@ status: "Working paper"
 citation: "Lin, D. (2026). Court Intervention and Reinvestment in Neglected Properties: Evidence from Philadelphia [Working paper]."
 abstract: |
   Rehabilitation can stall when owners do not act and others lack authority to intervene. We examine whether seeking conservatorship under Pennsylvania’s Act 135, which allows courts to appoint third parties to organize rehabilitation, increases building reinvestment. We link court, permit, and deed records to track building work and property transfers before and after filing at 290 Philadelphia properties petitioned in 2013-2020. A matched difference-in-differences design with staggered filings uses nearby distressed properties without recorded petitions over the same dates to estimate how these outcomes would have changed without filing. We find that filing increases the probability of recorded completion of building work by 11.4 percentage points in the first year and 21.3 points in the second. The increase persists into the third year and is concentrated in work with permits issued on or after filing. Over three years, completed work at petitioned properties often occurs without a transfer, while nearly half of those with transfers have no recorded completion. Our findings suggest that court intervention can increase building reinvestment, while property transfers alone are an incomplete indicator of rehabilitation.
-#links:
-#  - { label: "SSRN", url: "TBD"}
+links:
+  - { label: "SSRN", url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7747078"}
 # honors:
 #  - label: "Award name"
 #    url: "https://example.com/award"
